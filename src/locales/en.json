@@ -1,0 +1,13 @@
+{
+  "choise": "choise.o",
+  "message": {
+    "header_title": "Chose.o App (On constructing🛠️)"
+  },
+  "word": {
+    "language": "Languages",
+    "lang": {
+      "korean": "Korean",
+      "english": "English"
+    }
+  }
+}
